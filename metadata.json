@@ -1,0 +1,6 @@
+{
+  "name": "Plantão Fácil",
+  "description": "Organização simples e prática de escalas e plantões de enfermagem com relatórios visuais e calendário intuitivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
